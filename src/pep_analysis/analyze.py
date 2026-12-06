@@ -85,6 +85,7 @@ def get_status_commit_date(pep_path: str, target_statuses: tuple[str, ...]) -> d
         [
             "log",
             PINNED_COMMIT,
+            "--follow",
             "--reverse",
             "--format=%ct",
             "-p",
